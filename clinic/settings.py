@@ -25,13 +25,7 @@ SECRET_KEY = 'django-insecure-hk8@x#m3!z9q&w5^c2v7b4n1p6s0r9t8y5u3i2o4e7d6f1g0h'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = [
-                 "localhost",
-                 "127.0.0.1",
-                 ".vercel.app",
-                 "gofman-clinic-site.vercel.app",
-"gofman-clinic-site-3s7t8hhh4-done-projects.vercel.app"
-]
+ALLOWED_HOSTS = ["*"]
 
 CSRF_TRUSTED_ORIGINS = [
     "https://*.vercel.app",
